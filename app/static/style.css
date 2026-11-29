@@ -12,9 +12,6 @@ main {
     align-items: start;
 }
 
-.functional {
-}
-
 body {
     background-color: var(--bg-main);
 }
