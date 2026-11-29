@@ -4,6 +4,17 @@
     --text-main: #E3DDD8;
     --accent: #C8987A;
   }
+  
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.functional {
+}
+
 body {
     background-color: var(--bg-main);
 }
@@ -12,12 +23,12 @@ h1 {
     background-color: var(--bg-card);
     color: var(--text-main);
     border-radius: 8px;
+    grid-column: 1 / -1;
 }
 
 input, button {
     color: var(--text-main);
     font-size: 20px;
-    size: clamp(13px, 1vw, 18px);
     background-color: var(--accent);
     border: solid var(--bg-card);
     border-radius: 15px;
@@ -35,6 +46,7 @@ button:hover {
     background-color: #243F5F;
     transition: 0.6s;
 }
+
 .history {
     background-color: var(--accent);
     color: var(--text-main);
@@ -43,8 +55,57 @@ button:hover {
     border-radius: 10px;
     padding: 20px;
     margin-left: 20px;
+    border: 2px solid var(--bg-card);
 }
+
 .history_tag {
     display: flex;
     font-size: 25px;
+    color: var(--bg-card);
+    text-decoration: underline;
+    
+}
+
+.avg_data {
+    background-color: var(--accent);
+    width: fit-content;
+    color: var(--text-main);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    border: 2px solid var(--bg-card);
+
+}
+
+.avg_temp {
+    font-size: 40px;
+}
+
+.avg_stats {
+    font-size: 25px;
+    color: #e3ddd8b2;
+}
+
+.source {
+    background-color: var(--accent);
+    width: fit-content;
+    color: var(--text-main);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    border: 2px solid var(--bg-card);
+    display: inline-block;
+    transition: 1s ease;
+}
+
+.source:hover {
+    transform: scale(1.15);
+    
+}
+
+.sources_list {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
 }
